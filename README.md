@@ -31,8 +31,8 @@ A responsive business website developed as part of the **Digital Heroes Training
 
 ## 📌 Live Demo
 
-(Add your GitHub Pages or Netlify link here)
+https://nikhil-kumar100.github.io/NorthPeak_Digital/
 
 ## 👨‍💻 Developed By
 
-Nikhil Kumar
+Nikhil Kumar gupta
